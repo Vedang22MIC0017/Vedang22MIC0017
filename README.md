@@ -1,5 +1,5 @@
 # 💫 About Me:
-Full stack web developer , working mainly with java , javascript and react , other web development frameworks <br>proficient in DSA , 300 + problems solved in DSA<br>Intermediate in AI/ML<br>over 20+ projects  and building more currently <br>Studing in VIT Vellore <br>Looking for opportunities in companies to showcase skills and contribute , contact me at vedaaryan123@gmail.com
+Full stack web developer , working mainly with java , javascript and react , other web development frameworks <br>proficient in DSA , 300 + problems solved in DSA<br>Intermediate in AI/ML<br>over 30+ projects  and building more currently <br>Studing in VIT Vellore <br>Looking for opportunities in companies to showcase skills and contribute , contact me at vedaaryan123@gmail.com
 
 
 ## 🌐 Socials:
